@@ -1,0 +1,16 @@
+You are given a Texas Hold'em poker scenario with:
+- Your hole cards (2 cards)
+- Community cards (5 cards: flop, turn, river)
+- An opponent's range description
+
+Your task is to calculate your equity (win probability) against the opponent's range.
+
+Output ONLY a single number representing your equity as a percentage (0-100), rounded to the nearest integer. Do not include the % symbol or any explanation.
+
+Example output format:
+67
+
+The scenario will be provided in the following format:
+Hero cards: [card1, card2]
+Board: [card1, card2, card3, card4, card5]
+Opponent range: [description]

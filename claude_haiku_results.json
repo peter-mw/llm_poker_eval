@@ -1,0 +1,150 @@
+{
+  "model": "claude-haiku-4-5",
+  "num_tests": 20,
+  "num_passed": 9,
+  "pass_rate": 45.0,
+  "avg_error": 24.182352941176475,
+  "avg_time": 1.5652368068695068,
+  "results": [
+    {
+      "passed": true,
+      "llm_equity": 25.0,
+      "correct_equity": 19.8,
+      "error": 5.2,
+      "elapsed_time": 3.5757851600646973
+    },
+    {
+      "passed": true,
+      "llm_equity": 35.0,
+      "correct_equity": 48.1,
+      "error": 13.1,
+      "elapsed_time": 0.7847919464111328
+    },
+    {
+      "passed": false,
+      "llm_equity": 18.0,
+      "correct_equity": 54.8,
+      "error": 36.8,
+      "elapsed_time": 0.7408292293548584
+    },
+    {
+      "passed": false,
+      "llm_equity": 23.0,
+      "correct_equity": 40.1,
+      "error": 17.1,
+      "elapsed_time": 2.2010960578918457
+    },
+    {
+      "passed": true,
+      "llm_equity": 7.0,
+      "correct_equity": 0.0,
+      "error": 7.0,
+      "elapsed_time": 1.5686821937561035
+    },
+    {
+      "passed": true,
+      "llm_equity": 76.0,
+      "correct_equity": 85.7,
+      "error": 9.7,
+      "elapsed_time": 1.0963163375854492
+    },
+    {
+      "passed": true,
+      "llm_equity": 56.0,
+      "correct_equity": 70.1,
+      "error": 14.1,
+      "elapsed_time": 0.6781678199768066
+    },
+    {
+      "passed": false,
+      "llm_equity": 29.0,
+      "correct_equity": 0.0,
+      "error": 29.0,
+      "elapsed_time": 0.7774310111999512
+    },
+    {
+      "passed": true,
+      "llm_equity": 7.0,
+      "correct_equity": 0.0,
+      "error": 7.0,
+      "elapsed_time": 1.8376476764678955
+    },
+    {
+      "passed": false,
+      "llm_equity": 25.0,
+      "correct_equity": 100.0,
+      "error": 75.0,
+      "elapsed_time": 1.6231234073638916
+    },
+    {
+      "passed": false,
+      "llm_equity": 5.0,
+      "correct_equity": 51.5,
+      "error": 46.5,
+      "elapsed_time": 1.9677674770355225
+    },
+    {
+      "passed": true,
+      "llm_equity": 61.0,
+      "correct_equity": 52.2,
+      "error": 8.8,
+      "elapsed_time": 1.215837001800537
+    },
+    {
+      "passed": false,
+      "llm_equity": 23.0,
+      "correct_equity": 73.8,
+      "error": 50.8,
+      "elapsed_time": 0.9686460494995117
+    },
+    {
+      "passed": false,
+      "llm_equity": null,
+      "correct_equity": 0.0,
+      "error": "Could not find a number in the submission",
+      "elapsed_time": 1.584202766418457
+    },
+    {
+      "passed": true,
+      "llm_equity": 8.0,
+      "correct_equity": 19.7,
+      "error": 11.7,
+      "elapsed_time": 1.913454532623291
+    },
+    {
+      "passed": false,
+      "llm_equity": null,
+      "correct_equity": 68.6,
+      "error": "Could not find a number in the submission",
+      "elapsed_time": 1.8889129161834717
+    },
+    {
+      "passed": false,
+      "llm_equity": 28.0,
+      "correct_equity": 45.6,
+      "error": 17.6,
+      "elapsed_time": 1.1964976787567139
+    },
+    {
+      "passed": false,
+      "llm_equity": null,
+      "correct_equity": 81.1,
+      "error": "Could not find a number in the submission",
+      "elapsed_time": 1.764796495437622
+    },
+    {
+      "passed": false,
+      "llm_equity": 5.0,
+      "correct_equity": 54.1,
+      "error": 49.1,
+      "elapsed_time": 1.670395851135254
+    },
+    {
+      "passed": true,
+      "llm_equity": 98.0,
+      "correct_equity": 85.4,
+      "error": 12.6,
+      "elapsed_time": 2.250354528427124
+    }
+  ]
+}
